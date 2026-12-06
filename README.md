@@ -103,18 +103,19 @@ _...and many more! Explore all [my repositories](https://github.com/Alphashivesh
 ---
 
 
+
 ## 📈 GitHub Stats & Contributions
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alphashivesh&show_icons=true&theme=dracula&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alphashivesh&layout=compact&langs_count=12&theme=dracula" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Alphashivesh&show_icons=true&theme=dracula" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alphashivesh&layout=compact&theme=dracula" width="48%" alt="Top Languages"/>
 </p>
 
 ## 📌 Featured Gists
 
 <p align="center">
   <a href="https://gist.github.com/Alphashivesh/999130757ee600c598bb22fdd081b6c0">
-    <img src="https://github-readme-stats.vercel.app/api/gist?id=999130757ee600c598bb22fdd081b6c0&theme=dracula" width="480" alt="Featured Gist" />
+    📌 View My Featured Gist
   </a>
 </p>
 
@@ -123,10 +124,9 @@ _...and many more! Explore all [my repositories](https://github.com/Alphashivesh
 ## 📊 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/Alphashivesh">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alphashivesh&theme=dracula&hide_border=true&area=true" width="100%" alt="Shivesh's GitHub Activity Graph" />
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alphashivesh&theme=dracula&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
 </p>
+
 
 ## 📫 Connect with Me
 
