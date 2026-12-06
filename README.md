@@ -102,62 +102,55 @@ _...and many more! Explore all [my repositories](https://github.com/Alphashivesh
 
 ---
 
+
 ## 📈 GitHub Stats & Contributions
 
 <p align="center">
-  <img src="https://github-stats-extended-shivesh.vercel.app/api?username=Alphashivesh&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Shivesh's+Stats&show=prs_merged,prs_reviewed,prs_merged_percentage,reviews" />
-
-  <img src="https://github-stats-extended-shivesh.vercel.app/api/top-langs/?username=Alphashivesh&show_icons=true&theme=calm&layout=compact&langs_count=16" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Alphashivesh&show_icons=true&theme=dracula&rank_icon=github&include_all_commits=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alphashivesh&layout=compact&langs_count=12&theme=dracula" alt="Top Languages" />
 </p>
 
 ## 📌 Featured Gists
 
-<br>
-
 <p align="center">
   <a href="https://gist.github.com/Alphashivesh/999130757ee600c598bb22fdd081b6c0">
-    <img
-      src="https://github-stats-extended-shivesh.vercel.app/api/gist?id=999130757ee600c598bb22fdd081b6c0&theme=calm&show_owner=true"
-      width="480"
-    />
-  </a>
-  <!-- &nbsp;&nbsp;&nbsp;&nbsp; -->
-  <a href="https://gist.github.com/Alphashivesh/YOUR_SECOND_GIST_ID">
-    <img
-      src="https://github-stats-extended-shivesh.vercel.app/api/gist?id=YOUR_SECOND_GIST_ID&theme=calm&show_owner=true"
-      width="480"
-    />
+    <img src="https://github-readme-stats.vercel.app/api/gist?id=999130757ee600c598bb22fdd081b6c0&theme=dracula" width="480" alt="Featured Gist" />
   </a>
 </p>
+
 ---
+
+## 📊 Contribution Activity
 
 <p align="center">
   <a href="https://github.com/Alphashivesh">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Alphashivesh&theme=dracula&hide_border=true"
-      alt="Shivesh's GitHub Activity Graph"
-    />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alphashivesh&theme=dracula&hide_border=true&area=true" width="100%" alt="Shivesh's GitHub Activity Graph" />
   </a>
 </p>
 
 ## 📫 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/shivesh-kumar-39240b264)  
-📧 shiveshkumar73520@gmail.com  
-🌐 [GitHub Profile](https://github.com/Alphashivesh)
+<p align="center">
+  <a href="https://linkedin.com/in/shivesh-kumar-39240b264">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Alphashivesh">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+📧 shiveshkumar73520@gmail.com
 
 ---
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&lines=Hello+World!;I+am+a+Programmer;I+love+Open+Source;Coding+is+Life" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&color=00FF00&center=true&vCenter=true&width=600&lines=Hello+World!;I+am+a+Programmer;I+love+Open+Source;Coding+is+Life" alt="Typing SVG" />
 </p>
 
 <p align="center">
-<img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="800"/>
+  <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="800" alt="Coding animation" />
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Random Quote" />
 </p>
